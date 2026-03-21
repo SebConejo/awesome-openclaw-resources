@@ -33,7 +33,7 @@ jobs:
           # 2. Check that all list items follow the format: - [Name](url) - Description
           echo ""
           echo "2. Checking item format..."
-          ALL_ITEMS=$(grep -E '^\- \[' README.md)
+          ALL_ITEMS=$(grep -E '^\- \[' README.md | grep -v '](#' || true)
           BAD_FORMAT=$(echo "$ALL_ITEMS" | grep -vE '^\- \[.+\]\(https?://.+\) - .+' || true)
           if [ -n "$BAD_FORMAT" ]; then
             echo "ERROR: These items do not follow the format '- [Name](url) - Description':"
