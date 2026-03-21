@@ -1,0 +1,94 @@
+name: Validate PR
+
+on:
+  pull_request:
+    branches: [main]
+    paths: ['README.md']
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate awesome list format
+        run: |
+          echo "=== Checking README.md format ==="
+
+          FAILED=0
+
+          # 1. Check that all items in Open Source sections link to github.com or gitlab.com
+          echo ""
+          echo "1. Checking Open Source links point to GitHub/GitLab..."
+          OS_ITEMS=$(awk '/^## Open Source Projects$/,/^## Tutorials$/' README.md | grep -E '^\- \[')
+          BAD_LINKS=$(echo "$OS_ITEMS" | grep -v 'github.com\|gitlab.com' || true)
+          if [ -n "$BAD_LINKS" ]; then
+            echo "ERROR: These Open Source items do not link to GitHub/GitLab:"
+            echo "$BAD_LINKS"
+            FAILED=1
+          else
+            echo "PASS: All Open Source links point to GitHub/GitLab."
+          fi
+
+          # 2. Check that all list items follow the format: - [Name](url) - Description
+          echo ""
+          echo "2. Checking item format..."
+          ALL_ITEMS=$(grep -E '^\- \[' README.md)
+          BAD_FORMAT=$(echo "$ALL_ITEMS" | grep -vE '^\- \[.+\]\(https?://.+\) - .+' || true)
+          if [ -n "$BAD_FORMAT" ]; then
+            echo "ERROR: These items do not follow the format '- [Name](url) - Description':"
+            echo "$BAD_FORMAT"
+            FAILED=1
+          else
+            echo "PASS: All items follow the correct format."
+          fi
+
+          # 3. Check for empty descriptions
+          echo ""
+          echo "3. Checking for empty descriptions..."
+          EMPTY=$(grep -E '^\- \[.+\]\(.+\) - $' README.md || true)
+          if [ -n "$EMPTY" ]; then
+            echo "ERROR: These items have empty descriptions:"
+            echo "$EMPTY"
+            FAILED=1
+          else
+            echo "PASS: No empty descriptions."
+          fi
+
+          # 4. Check for duplicate URLs
+          echo ""
+          echo "4. Checking for duplicate URLs..."
+          URLS=$(grep -oE '\(https?://[^)]+\)' README.md | sort)
+          DUPES=$(echo "$URLS" | uniq -d || true)
+          if [ -n "$DUPES" ]; then
+            echo "WARNING: Duplicate URLs found (may be intentional if listed in multiple categories):"
+            echo "$DUPES"
+          else
+            echo "PASS: No duplicate URLs."
+          fi
+
+          # 5. Check for blocked projects
+          echo ""
+          echo "5. Checking for blocked projects..."
+          BLOCKED=$(grep -i 'ClawRouter\|BlockRunAI' README.md || true)
+          if [ -n "$BLOCKED" ]; then
+            echo "ERROR: Blocked project detected. This project is not eligible for the list."
+            echo "$BLOCKED"
+            FAILED=1
+          else
+            echo "PASS: No blocked projects."
+          fi
+
+          echo ""
+          if [ "$FAILED" -eq 1 ]; then
+            echo "=== VALIDATION FAILED ==="
+            exit 1
+          else
+            echo "=== ALL CHECKS PASSED ==="
+          fi
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress README.md
+          fail: false
