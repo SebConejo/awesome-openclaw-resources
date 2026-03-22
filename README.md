@@ -77,6 +77,9 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 - [OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) - Reinforcement learning framework that turns conversations into training signals for personalized agents.
 - [Awesome OpenClaw Agents](https://github.com/mergisi/awesome-openclaw-agents) - 162+ production-ready AI agent templates across 19 categories.
 
+- [Tubeify](https://clawhub.ai/esokullu/tubeify) - AI video editor skill that removes pauses, filler words, and dead air from YouTube recordings via API.
+- [LobsterDomains](https://clawhub.ai/esokullu/lobsterdomains) - Skill for registering ICANN domains with crypto payments (USDC/USDT/ETH/BTC) via REST API.
+
 ## Tutorials
 
 - [freeCodeCamp Full Tutorial](https://www.freecodecamp.org/news/openclaw-full-tutorial-for-beginners/) - 60-minute video covering zero to autonomous agent deployment with 25+ modules.
