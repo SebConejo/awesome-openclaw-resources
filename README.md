@@ -1,3 +1,7 @@
+
+<img width="2560" height="712" alt="Frame 1710" src="https://github.com/user-attachments/assets/f8de800d-c745-4e12-b07d-90b270263e16" />
+
+
 # Awesome OpenClaw Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of awesome open source projects, tools, tutorials, podcasts, and content creators for [OpenClaw](https://github.com/openclaw/openclaw), the open-source autonomous AI agent.
