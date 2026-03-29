@@ -76,6 +76,7 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 - [YouTube Skill](https://github.com/happynocode/openclaw-skill-youtube) - YouTube video transcript extraction and summarization.
 - [OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) - Reinforcement learning framework that turns conversations into training signals for personalized agents.
 - [Awesome OpenClaw Agents](https://github.com/mergisi/awesome-openclaw-agents) - 162+ production-ready AI agent templates across 19 categories.
+- [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - Full X/Twitter automation plugin with 120 endpoints for tweets, replies, likes, follows, DMs, extractions, and giveaway draws.
 
 ## Tutorials
 
