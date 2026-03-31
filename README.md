@@ -76,6 +76,7 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 - [YouTube Skill](https://github.com/happynocode/openclaw-skill-youtube) - YouTube video transcript extraction and summarization.
 - [OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) - Reinforcement learning framework that turns conversations into training signals for personalized agents.
 - [Awesome OpenClaw Agents](https://github.com/mergisi/awesome-openclaw-agents) - 162+ production-ready AI agent templates across 19 categories.
+- [ToolRouter](https://toolrouter.com) - Give your AI agent superpowers with access to 150+ tools on demand with just one account. Competitor research, video production, web search, image generation, security scanning, and more. Works with ChatGPT, Claude, Cursor, and any MCP client. `npx -y toolrouter-mcp`
 
 ## Tutorials
 
