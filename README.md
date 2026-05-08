@@ -77,6 +77,10 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 - [OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) - Reinforcement learning framework that turns conversations into training signals for personalized agents.
 - [Awesome OpenClaw Agents](https://github.com/mergisi/awesome-openclaw-agents) - 162+ production-ready AI agent templates across 19 categories.
 
+### Terminals & UIs
+
+- [lucinate](https://github.com/lucinate-ai/lucinate) - Terminal-native TUI chat client for OpenClaw, Hermes, and OpenAI-compatible endpoints.
+
 ## Tutorials
 
 - [freeCodeCamp Full Tutorial](https://www.freecodecamp.org/news/openclaw-full-tutorial-for-beginners/) - 60-minute video covering zero to autonomous agent deployment with 25+ modules.
