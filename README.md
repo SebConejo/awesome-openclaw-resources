@@ -34,6 +34,7 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 - [Manifest](https://github.com/mnfst/manifest) - Open source LLM router with built-in observability dashboard. Tracks input tokens, output tokens, cache reads, cost, latency, and model per call.
 - [ClaWatch](https://github.com/GENWAY-AI/clawatch) - Real-time monitoring, cost tracking, and smart alerts for OpenClaw agents.
 - [ClawMetry](https://github.com/vivekchand/clawmetry) - Real-time observability dashboard with token and cost tracking with daily, weekly, and monthly breakdowns.
+- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Free open-source monitoring dashboard for OpenClaw AI agents — session tracking, token usage, 7-day trends, multi-model support, built with Vue 3 and Node.js.
 - [OpenClaw Dashboard (tugcantopaloglu)](https://github.com/tugcantopaloglu/openclaw-dashboard) - Secure monitoring dashboard with auth, TOTP MFA, cost tracking, live feed, and memory browser.
 - [OpenClaw Dashboard (mudrii)](https://github.com/mudrii/openclaw-dashboard) - Zero-dependency command center with cost cards and breakdowns.
 - [OpenClaw Langfuse Plugin](https://github.com/MCKRUZ/openclaw-langfuse) - Langfuse LLM observability plugin. Traces every agent turn with sessions, token usage, latency, and cost.
