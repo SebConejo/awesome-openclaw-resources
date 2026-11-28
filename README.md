@@ -103,6 +103,9 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 - [IBM Security Intelligence](https://www.ibm.com/think/podcasts/security-intelligence/openclaw-claude-opus-4-6-ai-agent-security) - Where AI agent security is headed with OpenClaw and Claude Opus 4.6.
 - [Round Table China](https://podcasts.apple.com/us/podcast/the-openclaw-craze/id793040690?i=1000755046222) - How the OpenClaw craze is transforming China's AI sector.
 - [Wall Street Breakfast](https://podcasts.apple.com/us/podcast/openclaws-gamechanger-moment/id1358381502?i=1000755776511) - OpenClaw's game-changer moment from a financial and market perspective.
+- [Y Combinator Startup Podcast - Personal AI Agents](https://podcasts.apple.com/us/podcast/openclaw-and-the-future-of-personal-ai-agents/id1236907421?i=1000748675694) - YC's Raphael Schaad interviews Peter Steinberger on local-first agents, memory and data ownership, and whether apps will disappear.
+- [The Enterprise AI Show #1075 - OpenClaw Enterprise](https://podcasts.apple.com/us/podcast/openclaw-enterprise-making-ai-agents-safe-for-the/id417826820?i=1000798467694) - Red Hat's Derek Carr and Mrunal Patel on OpenClaw Enterprise and the OpenShell sandbox for running agents at enterprise scale.
+- [Chain of Thought #86 - Vincent Koc](https://chainofthought.show/podcast/86-cutting-a-1-27m-ci-bill-by-95-and-unlocking-multiplayer-ai-with-openclaw-chief-architect-v/) - OpenClaw chief architect Vincent Koc on cutting an estimated $1.27M a month in CI compute by 95% and letting a team share the same agents.
 
 ## Content Creators
 
